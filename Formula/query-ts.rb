@@ -3,10 +3,10 @@ class QueryTs < Formula
 
   desc "CLI for querying the Tailscale API"
   homepage "https://github.com/1stvamp/query-ts"
-  url "https://github.com/1stvamp/query-ts/archive/refs/tags/v1.0.0.tar.gz"
+  url "https://codeload.github.com/1stvamp/query-ts/tar.gz/refs/tags/v1.1.1"
   # The url and sha256 are updated automatically on each release by the
   # homebrew bump workflow in the query-ts repo.
-  sha256 "d3dc1c710b2436b88a00421c78e0ddb51e20d6a346d1b9b72dd5dab4c132b148"
+  sha256 "e87fd81ed28194165c8e19b14709cd8632d42b8fb30e5347c710711e0fa1e5b2"
   license "Apache-2.0"
 
   depends_on "python@3.12"
